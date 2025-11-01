@@ -1,0 +1,32 @@
+export const SAMPLE_LISTINGS = [
+  {
+    id: '1',
+    title: 'PlayStation 5 (diskų versija)',
+    description: 'Puikios būklės PS5 su vienu valdikliu.',
+    price: 420,
+    images: [require('../assets/Consoles.png')],
+    contact: '+37060000001',
+    category: 'playstation',
+    createdAt: Date.now() - 1000 * 60 * 60 * 8,
+  },
+  {
+    id: '2',
+    title: 'Xbox Series X',
+    description: '1TB, puikiai veikia, su dėže.',
+    price: 390,
+    images: [require('../assets/Consoles2.png')],
+    contact: 'info@example.com',
+    category: 'xbox',
+    createdAt: Date.now() - 1000 * 60 * 60 * 30,
+  },
+  {
+    id: '3',
+    title: 'iPhone 14 Pro',
+    description: '256GB, Deep Purple, be įbrėžimų.',
+    price: 1150,
+    images: [require('../assets/Consoles3.png')],
+    contact: 'petras@example.com',
+    category: 'phones',
+    createdAt: Date.now() - 1000 * 60 * 60 * 80,
+  },
+];
